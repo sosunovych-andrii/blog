@@ -10,5 +10,13 @@
   <component name="PackageRequirementsSettings" />
   <component name="PyDocumentationSettings" />
   <component name="ReSTService" />
+  <component name="TemplatesService">
+    <option name="TEMPLATE_FOLDERS">
+      <list>
+        <option value="$MODULE_DIR$/templates" />
+        <option value="$MODULE_DIR$/templates/blog" />
+      </list>
+    </option>
+  </component>
   <component name="TestRunnerService" />
 </module>
